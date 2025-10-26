@@ -1,0 +1,18 @@
+
+.greeting-wrap {
+  max-height: 240px;              /* large enough to hold the greetings initially */
+  overflow: hidden;
+  transition: max-height 280ms ease, opacity 240ms ease, margin 240ms ease, padding 240ms ease;
+  opacity: 1;
+  margin-bottom: 18px;
+}
+
+/* Hidden state: collapse the block so the input/chat move up */
+.greeting-wrap.hidden {
+  max-height: 0;
+  opacity: 0;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  pointer-events: none;
+}
